@@ -33,3 +33,26 @@ for (int i = 0; i < array.GetLength(0); i++){
     }
     Console.WriteLine("]");
 }
+
+string data = "kho, chiso, hrllo.world, yurhj, ygygggggggyr, oor";
+char[] seperators = {',', '.'};
+string[] names = data.Split(seperators);
+foreach(string x in names){
+    Console.WriteLine(x);
+}
+
+string sentence = "I love Java Programming";
+Console.WriteLine("*************************BEFORE**********************");
+Console.WriteLine(sentence);
+
+string[] splittedSentence = sentence.Split(' ');
+
+int index = splittedSentence.IndexOf("Java");
+
+splittedSentence[index] = "C#";
+
+string joinedSentence = string.Join(" ", splittedSentence);
+
+Console.WriteLine("*************************AFTER**********************");
+Console.WriteLine(joinedSentence);
+
